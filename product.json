@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Nike Air Max 270",
+    "price": 150.0,
+    "category": "men",
+    "rating": 4.7,
+    "image": "https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg"
+  },
+  {
+    "name": "Adidas Ultraboost 22",
+    "price": 180.0,
+    "category": "men",
+    "rating": 4.8,
+    "image": "https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg"
+  },
+  {
+    "name": "Patagonia Fleece Jacket",
+    "price": 129.0,
+    "category": "men",
+    "rating": 4.6,
+    "image": "https://images.pexels.com/photos/994234/pexels-photo-994234.jpeg"
+  },
+  {
+    "name": "Levi's 511 Slim Fit Jeans",
+    "price": 69.5,
+    "category": "men",
+    "rating": 4.5,
+    "image": "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg"
+  },
+  {
+    "name": "Ray-Ban Wayfarer Sunglasses",
+    "price": 175.0,
+    "category": "men",
+    "rating": 4.9,
+    "image": "https://images.pexels.com/photos/343720/pexels-photo-343720.jpeg"
+  },
+  {
+    "name": "Timberland Premium Boots",
+    "price": 198.0,
+    "category": "men",
+    "rating": 4.7,
+    "image": "https://images.pexels.com/photos/1598506/pexels-photo-1598506.jpeg"
+  },
+  {
+    "name": "Under Armour Tech T-Shirt",
+    "price": 35.0,
+    "category": "men",
+    "rating": 4.4,
+    "image": "https://images.pexels.com/photos/991509/pexels-photo-991509.jpeg"
+  },
+  {
+    "name": "Casio G-Shock Watch",
+    "price": 130.0,
+    "category": "men",
+    "rating": 4.6,
+    "image": "https://images.pexels.com/photos/277390/pexels-photo-277390.jpeg"
+  },
+  {
+    "name": "The North Face Backpack",
+    "price": 89.0,
+    "category": "men",
+    "rating": 4.8,
+    "image": "https://images.pexels.com/photos/904616/pexels-photo-904616.jpeg"
+  },
+  {
+    "name": "Columbia Rain Jacket",
+    "price": 99.0,
+    "category": "men",
+    "rating": 4.5,
+    "image": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg"
+  },
+  {
+    "name": "Lululemon Align Leggings",
+    "price": 98.0,
+    "category": "women",
+    "rating": 4.9,
+    "image": "https://images.pexels.com/photos/1346187/pexels-photo-1346187.jpeg"
+  },
+  {
+    "name": "Zara Midi Dress",
+    "price": 49.9,
+    "category": "women",
+    "rating": 4.6,
+    "image": "https://images.pexels.com/photos/1335463/pexels-photo-1335463.jpeg"
+  },
+  {
+    "name": "Hoka One Running Shoes",
+    "price": 160.0,
+    "category": "women",
+    "rating": 4.8,
+    "image": "https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg"
+  },
+  {
+    "name": "Madewell Leather Tote",
+    "price": 188.0,
+    "category": "women",
+    "rating": 4.7,
+    "image": "https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg"
+  },
+  {
+    "name": "Aritzia Wilfred Sweater",
+    "price": 110.0,
+    "category": "women",
+    "rating": 4.6,
+    "image": "https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg"
+  },
+  {
+    "name": "Reiss Tailored Blazer",
+    "price": 325.0,
+    "category": "women",
+    "rating": 4.8,
+    "image": "https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg"
+  },
+  {
+    "name": "Skims Bodysuit",
+    "price": 68.0,
+    "category": "women",
+    "rating": 4.7,
+    "image": "https://images.pexels.com/photos/1346148/pexels-photo-1346148.jpeg"
+  },
+  {
+    "name": "Veja Sneakers",
+    "price": 125.0,
+    "category": "women",
+    "rating": 4.5,
+    "image": "https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg"
+  },
+  {
+    "name": "Everlane Day Heel",
+    "price": 115.0,
+    "category": "women",
+    "rating": 4.6,
+    "image": "https://images.pexels.com/photos/3363721/pexels-photo-3363721.jpeg"
+  },
+  {
+    "name": "Athleta Sports Bra",
+    "price": 54.0,
+    "category": "women",
+    "rating": 4.7,
+    "image": "https://images.pexels.com/photos/1346138/pexels-photo-1346138.jpeg"
+  }
+]
